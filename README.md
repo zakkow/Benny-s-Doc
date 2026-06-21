@@ -62,7 +62,7 @@ npm test
 
 ## Deployed site
 
-[DEPLOYED_URL_HERE]
+https://bennysdoc.netlify.app/ 
 
 ## Sources and citation methodology
 
