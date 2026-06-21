@@ -1,0 +1,164 @@
+/* Report view styles — BUILD_SPEC.md §2.3, UI_UX.md §5, §8a */
+
+/* ----- Section titles ----- */
+.report-section-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.report-section-title:first-child {
+  margin-top: 0;
+}
+
+/* ----- Report notes / body text ----- */
+.report-note {
+  font-size: 0.9375rem;
+  color: var(--ink);
+  opacity: 0.85;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.report-note-calm {
+  color: var(--cleared);
+  font-style: italic;
+}
+
+/* ----- Scope statement ----- */
+.scope-statement {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--clay-soft);
+}
+
+/* ----- Summary ----- */
+.report-summary {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--clay-soft);
+}
+
+/* ----- Sensitivity list ----- */
+.sensitivity-list {
+  list-style: none;
+  padding: 0;
+}
+
+.sensitivity-list li {
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+  background: var(--citation-bg);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+/* ----- Resources section (UI_UX.md §8a) ----- */
+.resources-section {
+  margin-top: 2.5rem;
+}
+
+.resource-item {
+  background: var(--citation-bg);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  margin-bottom: 0.75rem;
+  /* No icons, no shadows per UI_UX.md §8a */
+}
+
+.resource-name {
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  margin-bottom: 0.2rem;
+}
+
+.resource-desc {
+  font-size: 0.875rem;
+  color: var(--ink);
+  opacity: 0.85;
+  line-height: 1.5;
+  margin-bottom: 0.25rem;
+}
+
+.resource-contact {
+  font-size: 0.8125rem;
+  color: var(--clay);
+}
+
+.resource-url {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--clay);
+  margin-top: 0.2rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.resource-url:hover {
+  color: var(--ink);
+}
+
+/* ----- Closing statement ----- */
+.closing-statement {
+  margin-top: 2.5rem;
+  padding: 1rem;
+  background: var(--citation-bg);
+  border-radius: var(--radius);
+}
+
+.closing-statement .report-note {
+  margin-bottom: 0;
+}
+
+/* ----- Legal disclaimer (UI_UX.md §8a) ----- */
+.legal-disclaimer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--clay-soft);
+}
+
+.legal-disclaimer p {
+  font-size: 0.8125rem;
+  color: var(--ink);
+  opacity: 0.7;
+  line-height: 1.5;
+}
+
+/* ----- Actions row ----- */
+.actions-row {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* ----- Report container ----- */
+.report {
+  animation: report-fade-in 0.3s ease;
+}
+
+@keyframes report-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .report {
+    animation: none;
+  }
+}

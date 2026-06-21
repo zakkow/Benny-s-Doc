@@ -1,0 +1,12 @@
+[
+  {
+    "model": "invalidModelType",
+    "rule": "spouse_mandatory_inclusion",
+    "description": "This should fail validation on multiple fronts.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-05-03",
+      "asOfDate": "not-a-date"
+    }
+  }
+]

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" width="120" height="160">
+  <defs>
+    <style>
+      .ink { fill: none; stroke: #3E2B23; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .paper-fill { fill: #FAF7F1; }
+      .clay { fill: #A8704F; }
+      .clay-soft { fill: #D9B79C; }
+      .shadow { fill: #D9B79C; opacity: 0.3; }
+    </style>
+  </defs>
+  
+  <!-- Shadow ellipse -->
+  <ellipse cx="60" cy="150" rx="40" ry="8" class="shadow"/>
+  
+  <!-- Body - slightly circular (tiny bit tall) -->
+  <ellipse cx="60" cy="75" rx="42" ry="52" class="paper-fill ink"/>
+  
+  <!-- Lenses -->
+  <circle cx="48" cy="60" r="12" class="clay-soft ink"/>
+  <circle cx="72" cy="60" r="12" class="clay-soft ink"/>
+  
+  <!-- Bridge line -->
+  <line x1="60" y1="60" x2="60" y2="60" class="ink"/>
+  
+  <!-- Paper stack -->
+  <rect x="35" y="80" width="50" height="35" rx="2" class="paper-fill ink"/>
+  <rect x="38" y="83" width="44" height="29" rx="2" class="paper-fill ink"/>
+  
+  <!-- Paper lines -->
+  <line x1="42" y1="92" x2="78" y2="92" class="ink" stroke-width="1"/>
+  <line x1="42" y1="100" x2="78" y2="100" class="ink" stroke-width="1"/>
+  <line x1="42" y1="108" x2="70" y2="108" class="ink" stroke-width="1"/>
+  
+  <!-- Citation tab -->
+  <rect x="70" y="77" width="12" height="6" rx="1" class="clay ink"/>
+  
+  <!-- Left hand/arm -->
+  <ellipse cx="30" cy="115" rx="12" ry="8" class="paper-fill ink"/>
+  
+  <!-- Right hand/arm -->
+  <ellipse cx="90" cy="115" rx="12" ry="8" class="paper-fill ink"/>
+</svg>

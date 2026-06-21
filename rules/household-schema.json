@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "benefitguard-household-rule-schema",
+  "title": "Household Composition Rule",
+  "description": "Schema for household composition rule entries in BenefitGuard program files (SNAP, TANF, Medicaid/MAGI).",
+  "type": "object",
+  "required": ["model", "rule", "description", "citation"],
+  "additionalProperties": false,
+  "properties": {
+    "model": {
+      "type": "string",
+      "enum": ["residenceRelationshipModel", "taxHouseholdModel"],
+      "description": "Which household model this rule belongs to: residence/relationship (SNAP/TANF) or tax-filing (Medicaid/MAGI)"
+    },
+    "rule": {
+      "type": "string",
+      "description": "Unique rule identifier (e.g., 'spouse_mandatory_inclusion')"
+    },
+    "description": {
+      "type": "string",
+      "description": "Plain-language description of the household composition rule"
+    },
+    "citation": {
+      "type": "object",
+      "required": ["source", "section", "asOfDate"],
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "type": "string",
+          "description": "Name of the source document"
+        },
+        "section": {
+          "type": "string",
+          "description": "Section code within the source (e.g., 'PM 04-05-03')"
+        },
+        "asOfDate": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Date the rule was last confirmed accurate, in YYYY-MM-DD format"
+        },
+        "url": {
+          "type": "string",
+          "description": "Optional URL to the primary source"
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional human-readable clarification, not used in logic"
+    }
+  }
+}

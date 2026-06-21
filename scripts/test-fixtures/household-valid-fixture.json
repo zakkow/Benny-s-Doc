@@ -1,0 +1,13 @@
+[
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "spouse_mandatory_inclusion",
+    "description": "Legally married couples or civil union partners residing in the same dwelling must be included in the same SNAP household regardless of separate food purchase/prep.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-05-03",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13558"
+    }
+  }
+]

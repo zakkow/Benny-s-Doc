@@ -1,0 +1,12 @@
+[
+  {
+    "incomeTypeId": "child_support_received",
+    "counted": true,
+    "treatment": "counted as unearned income",
+    "deduction": null,
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-01-07-f"
+    }
+  }
+]

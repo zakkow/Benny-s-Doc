@@ -1,0 +1,19 @@
+[
+  { "id": "earned_income", "displayLabel": "Earned income (wages, salary, tips)" },
+  { "id": "self_employment", "displayLabel": "Self-employment income" },
+  { "id": "child_support_received", "displayLabel": "Child support received" },
+  { "id": "child_support_paid", "displayLabel": "Child support paid" },
+  { "id": "ssdi", "displayLabel": "SSDI (Social Security Disability Insurance)" },
+  { "id": "ssi", "displayLabel": "SSI (Supplemental Security Income)" },
+  { "id": "unemployment", "displayLabel": "Unemployment benefits" },
+  { "id": "tanf_cash", "displayLabel": "TANF cash assistance" },
+  { "id": "social_security", "displayLabel": "Social Security retirement/survivors" },
+  { "id": "pension", "displayLabel": "Pension or retirement" },
+  { "id": "veterans_benefits", "displayLabel": "Veterans benefits" },
+  { "id": "lump_sum", "displayLabel": "Lump sum payment (settlement, inheritance, etc.)" },
+  { "id": "eitc_refund", "displayLabel": "EITC / tax refund" },
+  { "id": "rental_income", "displayLabel": "Rental income" },
+  { "id": "investment_income", "displayLabel": "Investment income (dividends, interest)" },
+  { "id": "alimony_received", "displayLabel": "Alimony received" },
+  { "id": "gifts", "displayLabel": "Gifts or monetary contributions" }
+]

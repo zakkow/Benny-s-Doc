@@ -1,0 +1,336 @@
+/* Conflict card styles — signature visual element of BenefitGuard */
+/* See UI_UX.md §4 for full visual spec. */
+
+/* ----- Resolve-into-view animation ----- */
+.conflict-card {
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  margin-bottom: 1.5rem;
+}
+
+.conflict-card-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .conflict-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ----- Card structure ----- */
+.conflict-card {
+  background: var(--paper);
+  border: 1px solid var(--clay-soft);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+}
+
+/* ----- Shared header (income source or person) ----- */
+.conflict-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--clay-soft);
+}
+
+.conflict-label {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.conflict-amount {
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+  color: var(--clay);
+  font-weight: 500;
+}
+
+/* ----- Panels container — two panels in tension ----- */
+.conflict-panels {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  position: relative;
+}
+
+/* ----- Individual program panel ----- */
+.conflict-panel {
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--clay-soft);
+  background: var(--paper);
+}
+
+.conflict-panel:first-child {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.conflict-panel:last-child {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/* Program name badge */
+.conflict-panel-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--paper);
+  background: var(--clay);
+  padding: 0.15rem 0.5rem;
+  border-radius: 3px;
+  margin-bottom: 0.4rem;
+}
+
+/* Treatment state (Counted/Excluded) */
+.conflict-panel-treatment {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+/* Detail text */
+.conflict-panel-detail {
+  font-size: 0.875rem;
+  color: var(--ink);
+  opacity: 0.85;
+  line-height: 1.5;
+}
+
+/* Deduction note */
+.conflict-panel-deduction {
+  font-size: 0.8125rem;
+  color: var(--cleared);
+  margin-top: 0.25rem;
+  font-family: var(--font-mono);
+}
+
+/* ----- Divergence accent (between the two panels) ----- */
+.conflict-accent {
+  height: 4px;
+  background: var(--conflict);
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  /* Soft glow effect to draw attention without alarm */
+  box-shadow: 0 0 6px rgba(201, 139, 114, 0.3);
+}
+
+/* ----- AI explanation section ----- */
+.conflict-explanation {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--paper);
+  border: 1px solid var(--clay-soft);
+  border-radius: var(--radius);
+}
+
+.conflict-explanation-text {
+  font-size: 0.875rem;
+  color: var(--ink);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Calm loading state — a simple pulsing bar, not a spinner with personality */
+.conflict-explanation-loading {
+  height: 1rem;
+  width: 60%;
+  background: var(--clay-soft);
+  border-radius: 2px;
+  opacity: 0.4;
+  animation: explanation-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes explanation-pulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .conflict-explanation-loading {
+    animation: none;
+    opacity: 0.4;
+  }
+}
+
+/* ----- Citations block ----- */
+.conflict-citations {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--clay-soft);
+}
+
+.citation-block {
+  background: var(--citation-bg);
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.citation-source {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.citation-section {
+  color: var(--clay);
+}
+
+.citation-date {
+  color: var(--ink);
+  opacity: 0.7;
+  margin-left: auto;
+}
+
+/* ----- Composition variant overrides (BUILD_SPEC.md §7.2a) ----- */
+/* Visually distinct: uses --cleared accent instead of --conflict,
+ * and a left border indicator, signaling "who counts" not "what counts."
+ * But shares the same two-panel structure, color tokens, and type tokens
+ * so the two read as siblings in one design system. */
+
+.conflict-card-composition {
+  /* Slightly different card treatment — a left border in --cleared acts
+   * as a quick visual cue that this is a different finding category */
+  border-left: 3px solid var(--cleared);
+}
+
+.conflict-card-composition .conflict-panel-treatment {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+/* Composition variant uses a --cleared accent bar instead of --conflict,
+ * since the tension here is about who's counted, not what's counted */
+.conflict-card-composition .conflict-accent {
+  background: var(--cleared);
+  box-shadow: 0 0 6px rgba(139, 149, 116, 0.3);
+}
+
+/* Slightly different badge color to signal a different finding domain */
+.conflict-card-composition .conflict-panel-badge {
+  background: var(--cleared);
+}
+
+/* Composition labels use body font to signal "this is a person, not a dollar" */
+.conflict-card-composition .conflict-label {
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.composition-status-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.composition-status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.625rem 0.75rem;
+  background: var(--citation-bg);
+  border-radius: var(--radius);
+}
+
+.composition-status-program {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.composition-status-value {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+/* ----- Flag inaccurate finding (BUILD_SPEC.md §7.5) ----- */
+.conflict-flag {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--clay-soft);
+}
+
+.conflict-flag-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--clay);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.conflict-flag-link:hover:not(:disabled) {
+  color: var(--ink);
+}
+
+.conflict-flag-link:disabled {
+  opacity: 0.7;
+  cursor: default;
+  text-decoration: none;
+}
+
+.conflict-flag-form {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.conflict-flag-form[hidden] {
+  display: none;
+}
+
+.conflict-flag-input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1.5px solid var(--clay-soft);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  resize: vertical;
+}
+
+.conflict-flag-input:focus {
+  outline: none;
+  border-color: var(--clay);
+}
+
+.conflict-flag-submit {
+  align-self: flex-start;
+  font-size: 0.875rem;
+}

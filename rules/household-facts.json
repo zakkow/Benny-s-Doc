@@ -1,0 +1,9 @@
+[
+  { "id": "has_disability_member", "displayLabel": "Someone in the household receives disability payments" },
+  { "id": "self_employed", "displayLabel": "Someone in the household is self-employed" },
+  { "id": "receives_child_support", "displayLabel": "Household receives child support" },
+  { "id": "pays_child_support", "displayLabel": "Household member pays child support" },
+  { "id": "elderly_member", "displayLabel": "Household includes someone age 60 or older" },
+  { "id": "student_age_member", "displayLabel": "Household includes a member age 18-22 who may be a student or tax dependent" },
+  { "id": "separate_food_prep", "displayLabel": "Some household members buy and prepare food separately" }
+]

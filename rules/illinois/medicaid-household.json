@@ -1,0 +1,38 @@
+[
+  {
+    "model": "taxHouseholdModel",
+    "rule": "magi_household_definition",
+    "description": "Household composition for MAGI is governed by tax-filing relationships: tax filer, tax dependent, and non-filer categories. A tax dependent's household is the household of the tax filer claiming them, with non-filer rules applying only when someone is neither a filer nor a dependent.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 15-04 through 15-06",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=74663"
+    },
+    "notes": "This is a fundamentally different organizing concept from SNAP/TANF. MAGI uses tax-filing relationships, not residence or food-prep arrangements."
+  },
+  {
+    "model": "taxHouseholdModel",
+    "rule": "magi_tax_dependent_rule",
+    "description": "For a tax dependent, household is the household of the tax filer claiming them, except for specified tax-dependent categories where non-filer rules apply instead. Agencies are not obligated to verify tax-filer/dependent status and may accept self-attestation.",
+    "citation": {
+      "source": "CMS MAGI 2.0: Building MAGI Knowledge Part 1: Household Composition",
+      "section": "Household Composition Rules",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.medicaid.gov/state-resource-center/mac-learning-collaboratives/downloads/part-1-household.pdf"
+    },
+    "notes": "The evidentiary standard (self-attestation) is different from SNAP/TANF, which require documentation. This difference may create a composition conflict: a person in the SNAP household per residence rules may not be in the MAGI household if their tax-filing status places them elsewhere."
+  },
+  {
+    "model": "taxHouseholdModel",
+    "rule": "magi_self_attestation_standard",
+    "description": "IDHS may accept self-attestation of tax-filer/dependent status for MAGI household determination, rather than requiring the documentation SNAP and TANF require.",
+    "citation": {
+      "source": "CMS MAGI 2.0: Building MAGI Knowledge Part 1: Household Composition",
+      "section": "Household Composition Rules",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.medicaid.gov/state-resource-center/mac-learning-collaboratives/downloads/part-1-household.pdf"
+    },
+    "notes": "This evidentiary difference is reflected here even though it doesn't change the computed household itself — it changes how easily a person's inclusion in a household can shift."
+  }
+]

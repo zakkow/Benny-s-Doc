@@ -1,0 +1,26 @@
+[
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "filing_unit_definition",
+    "description": "The benefit unit for TANF cases is the Filing Unit plus any other optional persons the client wants to include in the case. The Filing Unit is all persons who must be included in a TANF case.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-01-00",
+      "asOfDate": "2015-07-08",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13477"
+    },
+    "notes": "This page states the mirror image of the SNAP admission: 'SNAP policy and TANF policy differ about who must be included in a case. For SNAP policy see PM 04-05-00.'"
+  },
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "filing_unit_mandatory_members",
+    "description": "A TANF Filing Unit must include all eligible parents and siblings who live with a dependent child for whom TANF benefits are requested or received. The client cannot choose to exclude someone who must be included in the cash case.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-01-02",
+      "asOfDate": "2015-07-08",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13482"
+    },
+    "notes": "Mandatory core members: parents and siblings living with a dependent child receiving TANF."
+  }
+]

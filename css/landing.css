@@ -1,0 +1,149 @@
+/* Landing view styles — BUILD_SPEC.md §2.1, UI_UX.md §9 anti-pattern enforcement */
+
+.landing-view {
+  animation: report-fade-in 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-view {
+    animation: none;
+  }
+}
+
+/* ----- Benny idle illustration ----- */
+.benny-idle-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.benny-idle {
+  max-width: 120px;
+  height: auto;
+}
+
+/* ----- Headline ----- */
+.landing-headline {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+  margin-bottom: 1rem;
+  /* Not centered — left-aligned per UI_UX.md §9 anti-patterns.
+     No gradient, no hero-number treatment. */
+}
+
+/* ----- Subtitle ----- */
+.landing-subtitle {
+  font-size: 1rem;
+  color: var(--ink);
+  opacity: 0.85;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 580px;
+}
+
+/* ----- Example section ----- */
+.landing-example {
+  margin-bottom: 2rem;
+}
+
+.landing-example-label {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+
+/* ----- Explanation text ----- */
+.landing-explanation {
+  font-size: 0.9375rem;
+  color: var(--ink);
+  opacity: 0.85;
+  line-height: 1.6;
+  margin-top: 1rem;
+  padding: 1rem;
+  background: var(--citation-bg);
+  border-radius: var(--radius);
+}
+
+/* ----- Divider ----- */
+.landing-divider {
+  border: none;
+  border-top: 1px solid var(--clay-soft);
+  margin: 2rem 0;
+}
+
+/* ----- Call to action section ----- */
+.landing-cta {
+  text-align: left;
+  margin-bottom: 2.5rem;
+}
+
+.landing-cta-headline {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.75rem;
+}
+
+.landing-cta-text {
+  font-size: 0.9375rem;
+  color: var(--ink);
+  opacity: 0.85;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  max-width: 520px;
+}
+
+.landing-cta-button {
+  font-size: 1rem;
+  padding: 0.8rem 2rem;
+}
+
+/* ----- Past reports section ----- */
+.landing-past-reports {
+  margin-top: 2.5rem;
+}
+
+.past-reports-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.past-report-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--citation-bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--ink);
+}
+
+.past-report-info {
+  flex: 1;
+}
+
+.past-report-title {
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.past-report-summary {
+  font-size: 0.875rem;
+  color: var(--ink);
+  opacity: 0.75;
+}
+
+.past-report-actions {
+  display: flex;
+  gap: 0.5rem;
+}

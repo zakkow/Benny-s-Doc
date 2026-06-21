@@ -1,0 +1,41 @@
+[
+  {
+    "incomeTypeId": "child_support_received",
+    "counted": false,
+    "treatment": "Exempt as MAGI unearned income. Child support payments are not IRS-taxable income.",
+    "deduction": null,
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-03-02-a",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=74657"
+    },
+    "notes": "MAGI exempts child support received as unearned income because it is not taxable income federally under IRS rules."
+  },
+  {
+    "incomeTypeId": "self_employment",
+    "counted": true,
+    "treatment": "Counted as earned income and taxable under MAGI. Deductions follow an actual-expense model with IRS Schedule C-aligned adjustments.",
+    "deduction": "actual allowable business expenses per IRS Schedule-C-aligned methodology",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-03-01 / PM 08-03-01-b",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=74636"
+    },
+    "notes": "PM 08-03-01 establishes self-employment as earned income under MAGI. PM 08-03-01-b covers business and self-employment expense deductions specifically. Appears to be an actual-expenses model."
+  },
+  {
+    "incomeTypeId": "lump_sum",
+    "counted": false,
+    "treatment": "Not counted as income in any month. MAGI follows IRS taxable-income rules and has no asset or resource test.",
+    "deduction": null,
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-03-00",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=15475"
+    },
+    "notes": "No dedicated lump-sum section exists under PM 08-03. MAGI counts income strictly by IRS taxable-income rules: most lump sums (personal injury awards, inheritances, life insurance proceeds) are not IRS-taxable income and are never counted."
+  }
+]

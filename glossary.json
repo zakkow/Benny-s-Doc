@@ -1,0 +1,8 @@
+{
+  "snap": "SNAP is a federal nutrition assistance program that helps eligible households buy food. In this project, it is one of the three programs being compared.",
+  "medicaid": "Medicaid is a health coverage program that helps eligible people access medical care. In this project, the Medicaid term refers to the MAGI-based version used for comparison.",
+  "tanf": "TANF is a temporary cash assistance program for eligible families with children. It is one of the three programs compared in this tool.",
+  "compositionConflict": "A composition conflict means the programs do not agree on who should be counted in the household. This can change which income is even considered for each program.",
+  "incomeConflict": "An income conflict means the programs treat the same income differently once the household is identified. This can affect whether income is counted, excluded, or treated with a different rule.",
+  "syntheticScenario": "A synthetic scenario is a computer-generated household profile built from real Illinois caseload and income patterns. These are test scenarios, not real applicants or real household records."
+}

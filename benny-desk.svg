@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <defs>
+    <style>
+      .ink { fill: none; stroke: #3E2B23; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .paper-fill { fill: #FAF7F1; }
+      .clay { fill: #A8704F; }
+      .clay-soft { fill: #D9B79C; }
+      .shadow { fill: #D9B79C; opacity: 0.3; }
+    </style>
+  </defs>
+  
+  <!-- Benny body - slightly circular (tiny bit tall) -->
+  <ellipse cx="100" cy="65" rx="32" ry="38" class="paper-fill ink"/>
+  
+  <!-- Benny lenses -->
+  <circle cx="88" cy="58" r="10" class="clay-soft ink"/>
+  <circle cx="112" cy="58" r="10" class="clay-soft ink"/>
+  
+  <!-- Bridge line -->
+  <line x1="98" y1="58" x2="102" y2="58" class="ink"/>
+  
+  <!-- Paper stack in Benny's hands -->
+  <rect x="75" y="75" width="50" height="30" rx="2" class="paper-fill ink"/>
+  <rect x="78" y="78" width="44" height="24" rx="2" class="paper-fill ink"/>
+  
+  <!-- Paper lines -->
+  <line x1="82" y1="87" x2="118" y2="87" class="ink" stroke-width="1"/>
+  <line x1="82" y1="94" x2="110" y2="94" class="ink" stroke-width="1"/>
+  
+  <!-- Citation tab -->
+  <rect x="110" y="72" width="12" height="6" rx="1" class="clay ink"/>
+  
+  <!-- Left hand/arm -->
+  <ellipse cx="70" cy="90" rx="10" ry="7" class="paper-fill ink"/>
+  
+  <!-- Right hand/arm -->
+  <ellipse cx="130" cy="90" rx="10" ry="7" class="paper-fill ink"/>
+  
+  <!-- Lamp base -->
+  <rect x="35" y="85" width="6" height="15" class="ink" stroke-width="2"/>
+  <ellipse cx="38" cy="100" rx="8" ry="3" class="ink"/>
+  
+  <!-- Lamp pole -->
+  <rect x="36" y="55" width="4" height="35" class="ink"/>
+  
+  <!-- Lamp shade -->
+  <polygon points="28,55 48,55 44,75 32,75" class="clay-soft ink"/>
+  
+  <!-- Desk shadow -->
+  <ellipse cx="100" cy="130" rx="70" ry="6" class="shadow"/>
+  
+  <!-- Desk legs -->
+  <rect x="35" y="110" width="8" height="20" class="clay ink"/>
+  <rect x="157" y="110" width="8" height="20" class="clay ink"/>
+  <rect x="50" y="115" width="6" height="15" class="clay ink"/>
+  <rect x="144" y="115" width="6" height="15" class="clay ink"/>
+  
+  <!-- Desk top -->
+  <rect x="20" y="100" width="160" height="15" rx="2" class="clay ink"/>
+  <rect x="20" y="95" width="160" height="8" rx="1" class="clay ink"/>
+  
+  <!-- Pen cup/holder -->
+  <ellipse cx="165" cy="95" rx="10" ry="4" class="clay ink"/>
+  <path d="M155 95 L155 80 Q165 75 175 80 L175 95" class="clay ink"/>
+  
+  <!-- Pen -->
+  <rect x="162" y="60" width="6" height="25" rx="1" class="clay ink"/>
+  <rect x="163" y="58" width="4" height="4" class="ink"/>
+</svg>

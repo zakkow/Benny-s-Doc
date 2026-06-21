@@ -1,0 +1,41 @@
+[
+  {
+    "incomeTypeId": "child_support_received",
+    "counted": true,
+    "treatment": "counted as unearned income, less a disregard of up to $100/month for one child or up to $200/month for two or more children",
+    "deduction": "up to $100/$200 disregard per month based on number of children receiving TANF on the case",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-01-07-f",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=15292"
+    },
+    "notes": "The TANF page itself cross-references the Medicaid/MAGI exemption: 'Child support is exempt from medical cases that use MAGI budgeting. See PM 08-03-02-a.' This is an explicit self-acknowledged cross-program inconsistency by IDHS."
+  },
+  {
+    "incomeTypeId": "self_employment",
+    "counted": true,
+    "treatment": "Countable income is gross earnings minus actual business expenses. Accurate, complete records of money received and spent are required. If records aren't kept, the case becomes ineligible. A month where expenses exceed gross earnings is not treated as a loss of earned income.",
+    "deduction": "actual allowable business expenses (must be documented)",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-01-01-a",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=15193"
+    },
+    "notes": "TANF does not recognize a self-employment loss as reducing countable income. Mandatory record-keeping with ineligibility as penalty for non-compliance. No '32% flat deduction' option exists — do not encode that."
+  },
+  {
+    "incomeTypeId": "lump_sum",
+    "counted": true,
+    "treatment": "Counted as available income for the month of receipt. Any amount remaining after that month becomes a countable asset.",
+    "deduction": "portion used to pay expenses related to receiving the lump sum is exempted",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-01-08",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=15340"
+    },
+    "notes": "Income tax refunds/EITC are explicitly NOT lump sum income under this section. Includes personal injury settlements, workers' comp settlements, insurance settlements, lottery winnings, inheritances, retroactive Social Security, retroactive Unemployment Insurance."
+  }
+]

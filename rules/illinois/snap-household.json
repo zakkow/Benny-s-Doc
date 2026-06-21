@@ -1,0 +1,74 @@
+[
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "household_definition",
+    "description": "The SNAP household is one person or a group of people who usually buy and prepare their food together.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-05-00",
+      "asOfDate": "2022-07-11",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13552"
+    },
+    "notes": "This page also states in IDHS's own words: 'TANF policy and SNAP policy differ about who must be included in a case. For TANF policy see PM 04-01-00.'"
+  },
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "spouse_mandatory_inclusion",
+    "description": "Legally married couples or civil union partners residing in the same dwelling must be included in the same SNAP household regardless of separate food purchase/prep, unless living quarters are totally separate with no shared living space.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-05-03",
+      "asOfDate": "2022-07-11",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13558"
+    },
+    "notes": "Shared entrance or hallway does not count as separate living quarters."
+  },
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "parent_child_under_22_mandatory_inclusion",
+    "description": "A parent and their child under age 22 must be included in the same SNAP household regardless of separate food purchase/prep, unless living quarters are totally separate.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-05-03",
+      "asOfDate": "2022-07-11",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13558"
+    },
+    "notes": "This is the mandatory-inclusion pair that creates the candidate composition conflict with MAGI: an 18-21-year-old living with a parent is in the SNAP household regardless of tax-filing status."
+  },
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "child_under_18_parental_control_mandatory_inclusion",
+    "description": "Any child under age 18 who is under the parental control (financially or non-financially dependent) of a non-parent adult SNAP household member must be included in that adult's SNAP household, even if the adult eats separately.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-05-03",
+      "asOfDate": "2022-07-11",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13558"
+    },
+    "notes": "Foster children are the named exception, with a separate election available under PM 04-05-05."
+  },
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "elderly_disabled_separate_household",
+    "description": "A person age 60 or older who cannot buy or prepare their own food due to a severe disability considered permanent under the Social Security Act may form a separate SNAP household despite shared food prep, provided the gross income of the people they live with is under 165% of the poverty level. If the elderly/disabled person has a spouse, the spouse must still be included in the same household.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-05-01",
+      "asOfDate": "2022-07-11",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13554"
+    },
+    "notes": "Three conditions must all be met: age 60+, severe/permanent disability, coresident gross income under 165% FPL."
+  },
+  {
+    "model": "residenceRelationshipModel",
+    "rule": "household_structure_categories",
+    "description": "A SNAP household consists of one of: (1) a person who lives alone; (2) a person who lives with others but buys and prepares food separately; or (3) a group of people who live together and customarily buy and prepare food together.",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 04-05-02",
+      "asOfDate": "2022-07-11",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=13556"
+    },
+    "notes": "Cross-references the elderly/disabled exception from PM 04-05-01."
+  }
+]

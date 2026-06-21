@@ -1,0 +1,10 @@
+[
+  {
+    "id": "idhs_help_line",
+    "name": "IDHS Help Line",
+    "description": "General assistance and information about Illinois Department of Human Services programs including SNAP, Medicaid, and TANF.",
+    "contact": "1-800-843-6154 / 1-866-324-5553 TTY",
+    "url": null,
+    "findingTypes": ["snap", "tanf", "medicaid", "general"]
+  }
+]

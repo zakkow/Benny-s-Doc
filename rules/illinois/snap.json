@@ -1,0 +1,54 @@
+[
+  {
+    "incomeTypeId": "child_support_paid",
+    "counted": false,
+    "treatment": "Excluded from gross monthly income when testing against the Gross Income Standard. Not an allowed deduction in the net benefit calculation.",
+    "deduction": null,
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 13-01-07 / WAG 13-01-07",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=16161"
+    },
+    "notes": "Court-ordered child support paid to a non-household member only. Alimony and voluntary payments not excluded. Implemented under Farm Bill 2002 flexibility."
+  },
+  {
+    "incomeTypeId": "self_employment",
+    "counted": true,
+    "treatment": "gross income minus actual, allowable business expenses",
+    "deduction": "actual allowable business expenses",
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 13",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=15588"
+    },
+    "notes": "Not a flat percentage deduction. Calculated as gross income minus actual, allowable business expenses."
+  },
+  {
+    "incomeTypeId": "eitc_refund",
+    "counted": false,
+    "treatment": "100% exempt from countable income in the month of receipt. Federal tax refunds and EITC are exempt indefinitely as an asset. State tax refunds are asset-exempt only for categorically eligible households.",
+    "deduction": null,
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-04-04-q",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=15662"
+    },
+    "notes": "Treated as a nonrecurring lump sum payment. Cross-reference PM 07-04-09 for asset treatment."
+  },
+  {
+    "incomeTypeId": "lump_sum",
+    "counted": false,
+    "treatment": "Exempt as income in the month received. Converts to a countable asset the following month.",
+    "deduction": null,
+    "citation": {
+      "source": "Illinois IDHS Cash, SNAP, and Medical Manual",
+      "section": "PM 08-04-04-q / WAG 08-04-04-q",
+      "asOfDate": "2026-05-06",
+      "url": "https://www.dhs.state.il.us/page.aspx?item=15662"
+    },
+    "notes": "Includes income tax refunds, rebates, retroactive one-time Social Security/SSI/TANF, retroactive child support Pass Through payments, and security deposit refunds. In practice, Broad-Based Categorical Eligibility removes the asset limit for most Illinois SNAP households."
+  }
+]
